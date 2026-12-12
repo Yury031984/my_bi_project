@@ -1,0 +1,32 @@
+{{
+    config(
+        alias='accounts',
+        materialized='table',
+        engine='MergeTree()',
+        order_by='account_id'
+    )
+}}
+
+    SELECT
+        account_id,
+        account_company_id,
+        account_provider_id,
+        account_use_sandbox,
+        account_point_of_sale_id,
+        account_data,
+        account_active,
+        account_search_disabled,
+        account_mode,
+        account_version,
+        account_use_commission,
+        account_service_api,
+        account_login,
+        account_password,
+        account_additional,
+        account_ticket_account,
+        account_book_account,
+        account_description,
+        account_printer,
+        account_type,
+        account_airlines
+    FROM mysql({{ var('mysql_1_conn') }}, 'accounts', {{ var('mysql_1_auth') }})

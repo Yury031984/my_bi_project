@@ -1,0 +1,30 @@
+{{
+    config(
+        alias='airports',
+        materialized='table',
+        engine='MergeTree()',
+        order_by='airport_id'
+    )
+}}
+
+    SELECT
+        airport_id,
+        airport_parent_id,
+        airport_country_id,
+        airport_code_iata,
+        airport_code_sirena,
+        airport_name_en,
+        airport_name_ru,
+        airport_state,
+        airport_latitude,
+        airport_longitude,
+        airport_zoom,
+        airport_timezone,
+        airport_status,
+        airport_type,
+        airports_city_id,
+        airport_create_date,
+        airport_update_date,
+        airport_region_id,
+        airport_is_active
+    FROM mysql({{ var('mysql_1_conn') }}, 'airports', {{ var('mysql_1_auth') }})
