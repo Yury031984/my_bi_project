@@ -88,8 +88,8 @@ WITH source_data AS (
 
     FROM mysql({{ var('mysql_3_conn') }}, 'transactions', {{ var('mysql_3_auth') }})
     WHERE transaction_updated_at >= '{{ watermark }}'
-      AND transaction_updated_at <= now('Europe/Moscow')
-      AND (transaction_date IS NULL OR transaction_date <= now('Europe/Moscow'))
+      AND transaction_updated_at <= now('Asia/Dubai')
+      AND (transaction_date IS NULL OR transaction_date <= now('Asia/Dubai'))
 )
 
     SELECT

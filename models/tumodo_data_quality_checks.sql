@@ -13,12 +13,12 @@
     {'model': 'tumodo_company_history', 'mysql_table': 'company_history', 'id_col': 'company_history_id', 'watermark_col': 'company_history_date', 'date_col': none, 'final': false, 'is_hotels': false},
     {'model': 'tumodo_currency', 'mysql_table': 'currency', 'id_col': 'currency_id', 'watermark_col': 'currency_id', 'date_col': none, 'final': false, 'is_hotels': false},
     {'model': 'tumodo_hotels_regions', 'mysql_table': 'hotels_regions', 'id_col': 'hotel_region_id_new', 'watermark_col': 'hotel_region_updated_at', 'date_col': none, 'final': false, 'is_hotels': true},
-    {'model': 'tumodo_hotels_services', 'mysql_table': 'hotels_services', 'id_col': 'hotel_service_id', 'watermark_col': 'hotel_service_date', 'date_col': none, 'final': false, 'is_hotels': false},
+    {'model': 'tumodo_hotels_services', 'mysql_table': 'hotels_services', 'id_col': 'hotel_service_id', 'watermark_col': 'hotel_service_date', 'date_col': 'hotel_service_date', 'final': false, 'is_hotels': false},
     {'model': 'tumodo_hotels', 'mysql_table': 'hotels', 'id_col': 'hotel_id', 'watermark_col': 'hotel_updated_at', 'date_col': none, 'final': false, 'is_hotels': true},
     {'model': 'tumodo_points_of_sale', 'mysql_table': 'points_of_sale', 'id_col': 'point_of_sale_id', 'watermark_col': none, 'date_col': none, 'final': false, 'is_hotels': false},
     {'model': 'tumodo_service_types', 'mysql_table': 'service_types', 'id_col': 'service_type_id', 'watermark_col': none, 'date_col': none, 'final': false, 'is_hotels': false},
-    {'model': 'tumodo_transactions', 'mysql_table': 'transactions', 'id_col': 'transaction_id', 'watermark_col': 'transaction_id', 'date_col': 'transaction_date', 'final': false, 'is_hotels': false},
-    {'model': 'tumodo_users', 'mysql_table': 'users', 'id_col': 'user_id', 'watermark_col': 'user_id', 'date_col': none, 'final': false, 'is_hotels': false}
+    {'model': 'tumodo_transactions', 'mysql_table': 'transactions', 'id_col': 'transaction_id', 'watermark_col': 'transaction_date', 'date_col': none, 'final': false, 'is_hotels': false},
+    {'model': 'tumodo_users', 'mysql_table': 'users', 'id_col': 'user_id', 'watermark_col': 'user_add_date', 'date_col': none, 'final': false, 'is_hotels': false}
 ] %}
 
 WITH
