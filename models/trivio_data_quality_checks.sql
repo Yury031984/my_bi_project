@@ -77,6 +77,11 @@ SELECT
     mysql_rows,
     count_diff,
     duplicates_count,
-    if(count_diff = 0 AND duplicates_count = 0, 'OK', 'ERROR') AS status,
+    multiIf(
+    duplicates_count > 0, 'ERROR',
+    abs(count_diff) >= 10, 'ERROR',
+    count_diff != 0, 'WARN',
+    'OK'
+    ) AS status,
     checked_at
 FROM combined

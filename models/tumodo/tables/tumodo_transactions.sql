@@ -13,7 +13,10 @@
 {% set watermark = '1970-01-01 00:00:00' %}
 {% if is_incremental() %}
     {% set max_ts_query %}
-        SELECT coalesce(toString(max(transaction_updated_at)), '1970-01-01 00:00:00')
+        SELECT coalesce(
+            toString(max(transaction_updated_at) - INTERVAL 3 DAY),
+            '1970-01-01 00:00:00'
+        )
         FROM {{ this }}
     {% endset %}
     {% set results = run_query(max_ts_query) %}
