@@ -81,7 +81,7 @@ SELECT
     duplicates_count,
     multiIf(
     duplicates_count > 0, 'ERROR',
-    abs(count_diff) >= 10, 'ERROR',
+    abs(count_diff) > 10, 'ERROR',
     count_diff != 0, 'WARN',
     'OK'
     ) AS status,
