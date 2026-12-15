@@ -26,7 +26,9 @@
     {'model': 'transactions', 'mysql_table': 'transactions', 'id_col': 'transaction_id', 'date_col': 'transaction_date', 'is_hotels': false},
     {'model': 'users', 'mysql_table': 'users', 'id_col': 'user_id', 'date_col': none, 'final': false, 'is_hotels': false},
     {'model': 'company_history', 'mysql_table': 'company_history', 'id_col': 'company_history_id', 'date_col': none, 'final': false, 'is_hotels': false},
-    {'model': 'provider_price_rules', 'mysql_table': 'provider_price_rules', 'id_col': 'provider_price_rule_id', 'date_col': none, 'final': false, 'is_hotels': false}
+    {'model': 'provider_price_rules', 'mysql_table': 'provider_price_rules', 'id_col': 'provider_price_rule_id', 'date_col': none, 'final': false, 'is_hotels': false},
+    {'model': 'orders', 'mysql_table': 'orders', 'id_col': 'order_id', 'date_col': 'order_date', 'is_hotels': false},
+    {'model': 'avia_service_brand_data', 'mysql_table': 'avia_service_brand_data', 'id_col': 'avia_service_brand_data_id', 'date_col': 'avia_service_brand_data_created_at', 'is_hotels': false}
 ] %}
 
 WITH
