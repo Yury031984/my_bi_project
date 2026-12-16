@@ -1,0 +1,356 @@
+version: 2
+
+models:
+  - name: bi_otdel_razvitiya_t_kam_transactions
+    description: ""
+    columns:
+      - name: transaction_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_date
+        data_type: date
+        description: ""
+
+      - name: transaction_company_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_user_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_sub_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_status
+        data_type: int32
+        description: ""
+
+      - name: transaction_sell_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_net_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_penalty
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_return_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: transaction_provider_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_service_start_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_service_end_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_parent_id
+        data_type: int32
+        description: ""
+
+      - name: ёхщыч Їрьшыш _шь 
+        data_type: string
+        description: ""
+
+      - name: c.user_last_name
+        data_type: string
+        description: ""
+
+      - name: company_name
+        data_type: string
+        description: ""
+
+      - name: company_active
+        data_type: int8
+        description: ""
+
+      - name: company_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: company_contract_date
+        data_type: date32
+        description: ""
+
+      - name: delta
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: ёсюЁ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: ёсюЁ_1_4
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: special_transactions
+        data_type: uint8
+        description: ""
+
+      - name: etosf
+        data_type: uint8
+        description: ""
+
+  - name: sp_admin_currency_value
+    description: ""
+    columns:
+      - name: date
+        data_type: datetime
+        description: ""
+
+      - name: rub_rub
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: rub_usd
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: rub_eur
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: eur_rub
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: eur_usd
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: eur_eur
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: usd_rub
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: usd_eur
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: usd_usd
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: kzt_eur
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: kzt_usd
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: kzt_rub
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: aed_eur
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: aed_usd
+        data_type: decimal(18, 6)
+        description: ""
+
+      - name: aed_rub
+        data_type: decimal(18, 6)
+        description: ""
+
+  - name: sp_admin_transactions
+    description: ""
+    columns:
+      - name: old_transaction_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_order_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_company_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_user_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_passenger_uid
+        data_type: int32
+        description: ""
+
+      - name: transaction_date
+        data_type: string
+        description: ""
+
+      - name: transaction_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_status
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_sub_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: transaction_account_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_provider_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_provider
+        data_type: string
+        description: ""
+
+      - name: tp_ртшр
+        data_type: uint8
+        description: ""
+
+      - name: tp_ртшр_фюя
+        data_type: uint8
+        description: ""
+
+      - name: tp_ртЄюсєё
+        data_type: uint8
+        description: ""
+
+      - name: tp_р¤Ёю¤ъёяЁхёё
+        data_type: uint8
+        description: ""
+
+      - name: tp_тшч√яЁшуы
+        data_type: uint8
+        description: ""
+
+      - name: tp_тшячры√
+        data_type: uint8
+        description: ""
+
+      - name: tp_фхыяЁ
+        data_type: uint8
+        description: ""
+
+      - name: tp_фюяёсюЁ√°ЄЁрЇ√
+        data_type: uint8
+        description: ""
+
+      - name: tp_цф
+        data_type: uint8
+        description: ""
+
+      - name: tp_ьхЁюяЁш Єш 
+        data_type: uint8
+        description: ""
+
+      - name: tp_юЄхыш
+        data_type: uint8
+        description: ""
+
+      - name: tp_ёЄЁрїютрэшх
+        data_type: uint8
+        description: ""
+
+      - name: tp_ртЄюсєё_фюя
+        data_type: uint8
+        description: ""
+
+      - name: tp_цф_фюя
+        data_type: uint8
+        description: ""
+
+      - name: tp_ЄЁрэёЇхЁ_фюя
+        data_type: uint8
+        description: ""
+
+      - name: tp_ёЄЁрїютрэшхяЁ
+        data_type: uint8
+        description: ""
+
+      - name: tp_ЄЁрэёЇхЁ√
+        data_type: uint8
+        description: ""
+
+      - name: tp_ЄЁрэёЇхЁ√_рЁхэфр
+        data_type: uint8
+        description: ""
+
+      - name: т√яшёър
+        data_type: int32
+        description: ""
+
+      - name: тючтЁрЄ√
+        data_type: int32
+        description: ""
+
+      - name: юсьхэ√
+        data_type: int32
+        description: ""
+
+      - name: юэырщэ
+        data_type: int32
+        description: ""
+
+      - name: юЇЇырщэ
+        data_type: int32
+        description: ""
+
+      - name: newtype
+        data_type: int32
+        description: ""
+
+      - name: transaction_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_gds
+        data_type: string
+        description: ""
+

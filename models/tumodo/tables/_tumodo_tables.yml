@@ -1,0 +1,632 @@
+version: 2
+
+models:
+  - name: tumodo_companies
+    description: ""
+    columns:
+      - name: company_id
+        data_type: int32
+        description: ""
+
+      - name: company_parent_id
+        data_type: int32
+        description: ""
+
+      - name: company_add_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_name
+        data_type: string
+        description: ""
+
+      - name: company_inn
+        data_type: string
+        description: ""
+
+      - name: company_kpp
+        data_type: string
+        description: ""
+
+      - name: company_manager
+        data_type: int8
+        description: ""
+
+      - name: company_active
+        data_type: int8
+        description: ""
+
+      - name: company_contract_date
+        data_type: date32
+        description: ""
+
+      - name: company_responsible_manager_id
+        data_type: int32
+        description: ""
+
+      - name: company_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: company_handler_manager_id
+        data_type: int32
+        description: ""
+
+      - name: company_point_of_sale_id
+        data_type: int32
+        description: ""
+
+      - name: company_country_id
+        data_type: int32
+        description: ""
+
+      - name: company_currency_id
+        data_type: int32
+        description: ""
+
+      - name: company_update_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_attraction_channel_id
+        data_type: uint32
+        description: ""
+
+      - name: company_crm_number
+        data_type: string
+        description: ""
+
+  - name: tumodo_company_history
+    description: ""
+    columns:
+      - name: company_history_id
+        data_type: int32
+        description: ""
+
+      - name: company_history_company_id
+        data_type: int16
+        description: ""
+
+      - name: company_history_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_history_user_id
+        data_type: int32
+        description: ""
+
+      - name: company_history_operation
+        data_type: string
+        description: ""
+
+      - name: company_history_ip
+        data_type: string
+        description: ""
+
+      - name: company_history_description
+        data_type: string
+        description: ""
+
+      - name: company_history_changes
+        data_type: string
+        description: ""
+
+  - name: tumodo_currency_value
+    description: ""
+    columns:
+      - name: currency_value_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_from_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_to_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_amount
+        data_type: decimal(20, 10)
+        description: ""
+
+      - name: currency_value_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: currency_value_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: currency_value_currency_source_id
+        data_type: uint32
+        description: ""
+
+  - name: tumodo_currency
+    description: ""
+    columns:
+      - name: currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_code
+        data_type: string
+        description: ""
+
+      - name: currency_iso
+        data_type: string
+        description: ""
+
+      - name: currency_symbol
+        data_type: string
+        description: ""
+
+      - name: locale_name
+        data_type: string
+        description: ""
+
+      - name: currency_banner_code
+        data_type: string
+        description: ""
+
+  - name: tumodo_hotels_regions
+    description: ""
+    columns:
+      - name: hotel_region_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_region_id_new
+        data_type: int32
+        description: ""
+
+      - name: hotel_region_parent_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_region_type
+        data_type: string
+        description: ""
+
+      - name: hotel_region_image
+        data_type: string
+        description: ""
+
+      - name: hotel_region_country_code
+        data_type: string
+        description: ""
+
+      - name: hotel_region_country_ru
+        data_type: string
+        description: ""
+
+      - name: hotel_region_country_en
+        data_type: string
+        description: ""
+
+      - name: hotel_region_name_ru
+        data_type: string
+        description: ""
+
+      - name: hotel_region_name_en
+        data_type: string
+        description: ""
+
+      - name: hotel_region_center_lat
+        data_type: string
+        description: ""
+
+      - name: hotel_region_center_long
+        data_type: string
+        description: ""
+
+      - name: hotel_region_sub_type
+        data_type: string
+        description: ""
+
+      - name: hotel_region_timezone
+        data_type: string
+        description: ""
+
+      - name: hotel_region_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_region_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_region_state_code
+        data_type: string
+        description: ""
+
+  - name: tumodo_hotels_services
+    description: ""
+    columns:
+      - name: hotel_service_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_account_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_service_order_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_hotel_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_serviceorder_id
+        data_type: string
+        description: ""
+
+      - name: hotel_service_serviceaccommodation_id
+        data_type: string
+        description: ""
+
+      - name: hotel_service_room_name
+        data_type: string
+        description: ""
+
+      - name: hotel_service_room_provider
+        data_type: string
+        description: ""
+
+      - name: hotel_service_contract_id
+        data_type: int32
+        description: ""
+
+  - name: tumodo_hotels
+    description: ""
+    columns:
+      - name: hotel_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_region_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_country_code
+        data_type: string
+        description: ""
+
+      - name: hotel_city
+        data_type: string
+        description: ""
+
+      - name: hotel_star_rating
+        data_type: int32
+        description: ""
+
+      - name: hotel_travel_line_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_name
+        data_type: string
+        description: ""
+
+      - name: hotel_country
+        data_type: string
+        description: ""
+
+      - name: hotel_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: hotel_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+  - name: tumodo_points_of_sale
+    description: ""
+    columns:
+      - name: point_of_sale_id
+        data_type: int32
+        description: ""
+
+      - name: point_of_sale_name
+        data_type: string
+        description: ""
+
+  - name: tumodo_service_types
+    description: ""
+    columns:
+      - name: service_type_id
+        data_type: int32
+        description: ""
+
+      - name: service_type_name
+        data_type: string
+        description: ""
+
+  - name: tumodo_transactions
+    description: ""
+    columns:
+      - name: transaction_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_account_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_company_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_user_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_status
+        data_type: int32
+        description: ""
+
+      - name: transaction_description
+        data_type: string
+        description: ""
+
+      - name: transaction_provider
+        data_type: string
+        description: ""
+
+      - name: transaction_provider_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_passenger_uid
+        data_type: int32
+        description: ""
+
+      - name: transaction_order_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_sub_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_ticket_number
+        data_type: string
+        description: ""
+
+      - name: transaction_net_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_fare
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_taxes
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_sell_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_return_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_tax_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_penalty
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_provider_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: transaction_service_start_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_service_end_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_markup
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_return_markup
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_10
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_18
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_19
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_22
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_origin
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_18
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_19
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_22
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_12
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_16
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_12
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_16
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_5
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_7
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_15
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_organization_prefix
+        data_type: string
+        description: ""
+
+      - name: transaction_original_currency_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_net_total_origin
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+  - name: tumodo_users
+    description: ""
+    columns:
+      - name: user_id
+        data_type: int32
+        description: ""
+
+      - name: user_company_id
+        data_type: int32
+        description: ""
+
+      - name: user_country_id
+        data_type: int32
+        description: ""
+
+      - name: user_email
+        data_type: string
+        description: ""
+
+      - name: user_first_name
+        data_type: string
+        description: ""
+
+      - name: user_middle_name
+        data_type: string
+        description: ""
+
+      - name: user_last_name
+        data_type: string
+        description: ""
+
+      - name: user_phone
+        data_type: string
+        description: ""
+
+      - name: user_is_coordinator
+        data_type: int8
+        description: ""
+
+      - name: user_is_main_coordinator
+        data_type: int8
+        description: ""
+
+      - name: user_add_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: user_active
+        data_type: int8
+        description: ""
+
+      - name: user_position
+        data_type: string
+        description: ""
+
+      - name: user_is_manager
+        data_type: int8
+        description: ""
+
+      - name: user_is_main_manager
+        data_type: int8
+        description: ""
+
+      - name: user_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: user_is_vip
+        data_type: int32
+        description: ""
+
+      - name: user_is_megavip
+        data_type: int8
+        description: ""
+

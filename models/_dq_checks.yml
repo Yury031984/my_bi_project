@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: trivio_data_quality_checks
+    description: ""
+    columns:
+      - name: table_name
+        data_type: string
+        description: ""
+
+      - name: clickhouse_rows
+        data_type: uint64
+        description: ""
+
+      - name: mysql_rows
+        data_type: uint64
+        description: ""
+
+      - name: count_diff
+        data_type: int64
+        description: ""
+
+      - name: duplicates_count
+        data_type: int64
+        description: ""
+
+      - name: status
+        data_type: string
+        description: ""
+
+      - name: checked_at
+        data_type: datetime('europe/moscow')
+        description: ""
+
+  - name: tumodo_data_quality_checks
+    description: ""
+    columns:
+      - name: table_name
+        data_type: string
+        description: ""
+
+      - name: clickhouse_rows
+        data_type: uint64
+        description: ""
+
+      - name: mysql_rows
+        data_type: uint64
+        description: ""
+
+      - name: count_diff
+        data_type: int64
+        description: ""
+
+      - name: duplicates_count
+        data_type: int64
+        description: ""
+
+      - name: status
+        data_type: string
+        description: ""
+
+      - name: checked_at
+        data_type: datetime('europe/moscow')
+        description: ""
+
