@@ -1,6 +1,5 @@
 name: Проверка кода (CI)
 
-# Когда запускать: при любом push в ветки main или dev, а также при Pull Request
 on:
   push:
     branches: [ "main", "dev" ]
@@ -30,19 +29,16 @@ jobs:
           MYSQL_1_USER: "ci_user"
           MYSQL_1_PASSWORD: "ci_password"
           MYSQL_1_DB: "ci_db"
-
           MYSQL_2_HOST: "localhost"
           MYSQL_2_PORT: "3306"
           MYSQL_2_USER: "ci_user"
           MYSQL_2_PASSWORD: "ci_password"
           MYSQL_2_DB: "ci_db"
-
           MYSQL_3_HOST: "localhost"
           MYSQL_3_PORT: "3306"
           MYSQL_3_USER: "ci_user"
           MYSQL_3_PASSWORD: "ci_password"
           MYSQL_3_DB: "ci_db"
-
           MYSQL_4_HOST: "localhost"
           MYSQL_4_PORT: "3306"
           MYSQL_4_USER: "ci_user"
@@ -51,10 +47,3 @@ jobs:
         run: |
           pip install dbt-clickhouse
           dbt parse --profiles-dir .github
-
-
-          
-        run: |
-          pip install dbt-clickhouse
-          dbt parse --profiles-dir .github
-
