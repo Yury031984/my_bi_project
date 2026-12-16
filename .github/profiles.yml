@@ -1,0 +1,10 @@
+my_bi_project:
+  target: ci
+  outputs:
+    ci:
+      type: clickhouse
+      host: localhost
+      port: 8123
+      user: default
+      password: ""
+      schema: analytics

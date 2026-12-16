@@ -1,0 +1,29 @@
+name: Проверка кода (CI)
+
+# Когда запускать: при любом push в ветки main или dev, а также при Pull Request
+on:
+  push:
+    branches: [ "main", "dev" ]
+  pull_request:
+
+jobs:
+  check-dbt-and-airflow:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Скачать код из репозитория
+        uses: actions/checkout@v4
+
+      - name: 2. Установить Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 3. Проверить синтаксис Python (DAG-файлы)
+        run: |
+          python -m compileall .
+
+      - name: 4. Установить dbt-clickhouse и проверить модели
+        run: |
+          pip install dbt-clickhouse
+          dbt parse --profiles-dir .github
