@@ -24,6 +24,37 @@ jobs:
           python -m compileall .
 
       - name: 4. Установить dbt-clickhouse и проверить модели
+        env:
+          MYSQL_1_HOST: "localhost"
+          MYSQL_1_PORT: "3306"
+          MYSQL_1_USER: "ci_user"
+          MYSQL_1_PASSWORD: "ci_password"
+          MYSQL_1_DB: "ci_db"
+
+          MYSQL_2_HOST: "localhost"
+          MYSQL_2_PORT: "3306"
+          MYSQL_2_USER: "ci_user"
+          MYSQL_2_PASSWORD: "ci_password"
+          MYSQL_2_DB: "ci_db"
+
+          MYSQL_3_HOST: "localhost"
+          MYSQL_3_PORT: "3306"
+          MYSQL_3_USER: "ci_user"
+          MYSQL_3_PASSWORD: "ci_password"
+          MYSQL_3_DB: "ci_db"
+
+          MYSQL_4_HOST: "localhost"
+          MYSQL_4_PORT: "3306"
+          MYSQL_4_USER: "ci_user"
+          MYSQL_4_PASSWORD: "ci_password"
+          MYSQL_4_DB: "ci_db"
         run: |
           pip install dbt-clickhouse
           dbt parse --profiles-dir .github
+
+
+          
+        run: |
+          pip install dbt-clickhouse
+          dbt parse --profiles-dir .github
+
