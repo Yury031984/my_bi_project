@@ -1755,3 +1755,1757 @@ models:
         data_type: int8
         description: ""
 
+  - name: accounts
+    description: ""
+    columns:
+      - name: account_id
+        data_type: int32
+        description: ""
+
+      - name: account_company_id
+        data_type: int32
+        description: ""
+
+      - name: account_provider_id
+        data_type: int32
+        description: ""
+
+      - name: account_use_sandbox
+        data_type: int32
+        description: ""
+
+      - name: account_point_of_sale_id
+        data_type: int32
+        description: ""
+
+      - name: account_data
+        data_type: string
+        description: ""
+
+      - name: account_active
+        data_type: int8
+        description: ""
+
+      - name: account_search_disabled
+        data_type: int8
+        description: ""
+
+      - name: account_mode
+        data_type: int8
+        description: ""
+
+      - name: account_version
+        data_type: int8
+        description: ""
+
+      - name: account_use_commission
+        data_type: int8
+        description: ""
+
+      - name: account_service_api
+        data_type: string
+        description: ""
+
+      - name: account_login
+        data_type: string
+        description: ""
+
+      - name: account_password
+        data_type: string
+        description: ""
+
+      - name: account_additional
+        data_type: string
+        description: ""
+
+      - name: account_ticket_account
+        data_type: string
+        description: ""
+
+      - name: account_book_account
+        data_type: string
+        description: ""
+
+      - name: account_description
+        data_type: string
+        description: ""
+
+      - name: account_printer
+        data_type: string
+        description: ""
+
+      - name: account_type
+        data_type: string
+        description: ""
+
+      - name: account_airlines
+        data_type: string
+        description: ""
+
+  - name: airlines
+    description: ""
+    columns:
+      - name: airline_id
+        data_type: int32
+        description: ""
+
+      - name: airline_code
+        data_type: string
+        description: ""
+
+      - name: airline_code_sirena
+        data_type: string
+        description: ""
+
+      - name: airline_num_code
+        data_type: string
+        description: ""
+
+      - name: airline_num_code_sirena
+        data_type: string
+        description: ""
+
+      - name: airline_name
+        data_type: string
+        description: ""
+
+      - name: airline_econom_max_weight_adult
+        data_type: int32
+        description: ""
+
+      - name: airline_econom_max_weight_child
+        data_type: int32
+        description: ""
+
+      - name: airline_econom_max_weight_infant
+        data_type: int32
+        description: ""
+
+      - name: airline_business_max_weight_adult
+        data_type: int32
+        description: ""
+
+      - name: airline_business_max_weight_child
+        data_type: int32
+        description: ""
+
+      - name: airline_business_max_weight_infant
+        data_type: int32
+        description: ""
+
+      - name: airline_active
+        data_type: int8
+        description: ""
+
+      - name: airline_use_sabre
+        data_type: int8
+        description: ""
+
+      - name: airline_use_sirena
+        data_type: int8
+        description: ""
+
+      - name: airline_use_own_sirena
+        data_type: int8
+        description: ""
+
+      - name: airline_use_galileo
+        data_type: int8
+        description: ""
+
+      - name: airline_use_skypicker
+        data_type: int8
+        description: ""
+
+      - name: airline_use_amadeus
+        data_type: int8
+        description: ""
+
+      - name: airline_use_gabriel
+        data_type: int8
+        description: ""
+
+      - name: airline_use_crane
+        data_type: int8
+        description: ""
+
+      - name: airline_use_vipservice
+        data_type: int8
+        description: ""
+
+      - name: airline_use_sig
+        data_type: int32
+        description: ""
+
+      - name: airline_use_itm
+        data_type: int8
+        description: ""
+
+      - name: airline_economy_classes
+        data_type: string
+        description: ""
+
+      - name: airline_business_classes
+        data_type: string
+        description: ""
+
+      - name: airline_nobaggage_classes
+        data_type: string
+        description: ""
+
+      - name: airline_use_foid
+        data_type: int8
+        description: ""
+
+      - name: airline_aviashift
+        data_type: int32
+        description: ""
+
+      - name: airline_inn
+        data_type: string
+        description: ""
+
+      - name: airline_kpp
+        data_type: string
+        description: ""
+
+      - name: airline_fullname
+        data_type: string
+        description: ""
+
+      - name: airline_applicable_carrier_codes
+        data_type: string
+        description: ""
+
+      - name: airline_name_ru
+        data_type: string
+        description: ""
+
+      - name: airline_name_en
+        data_type: string
+        description: ""
+
+      - name: airline_rules_link
+        data_type: string
+        description: ""
+
+      - name: airline_use_bta
+        data_type: int32
+        description: ""
+
+      - name: airline_use_aviacenter
+        data_type: int32
+        description: ""
+
+      - name: airline_use_aeroflot
+        data_type: int32
+        description: ""
+
+      - name: airline_use_mixvel
+        data_type: int32
+        description: ""
+
+      - name: airline_use_travelfusion
+        data_type: int32
+        description: ""
+
+      - name: airline_icao_code
+        data_type: string
+        description: ""
+
+      - name: airline_is_lowcoster
+        data_type: int16
+        description: ""
+
+      - name: airline_use_tbo
+        data_type: int32
+        description: ""
+
+      - name: airline_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: airline_use_tumodo
+        data_type: int32
+        description: ""
+
+      - name: airline_country_code
+        data_type: string
+        description: ""
+
+  - name: airports
+    description: ""
+    columns:
+      - name: airport_id
+        data_type: int32
+        description: ""
+
+      - name: airport_parent_id
+        data_type: int32
+        description: ""
+
+      - name: airport_country_id
+        data_type: int32
+        description: ""
+
+      - name: airport_code_iata
+        data_type: string
+        description: ""
+
+      - name: airport_code_sirena
+        data_type: string
+        description: ""
+
+      - name: airport_name_en
+        data_type: string
+        description: ""
+
+      - name: airport_name_ru
+        data_type: string
+        description: ""
+
+      - name: airport_state
+        data_type: string
+        description: ""
+
+      - name: airport_latitude
+        data_type: decimal(11, 8)
+        description: ""
+
+      - name: airport_longitude
+        data_type: decimal(11, 8)
+        description: ""
+
+      - name: airport_zoom
+        data_type: string
+        description: ""
+
+      - name: airport_timezone
+        data_type: string
+        description: ""
+
+      - name: airport_status
+        data_type: int8
+        description: ""
+
+      - name: airport_type
+        data_type: int8
+        description: ""
+
+      - name: airports_city_id
+        data_type: int32
+        description: ""
+
+      - name: airport_create_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: airport_update_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: airport_region_id
+        data_type: int32
+        description: ""
+
+      - name: airport_is_active
+        data_type: int8
+        description: ""
+
+  - name: attraction_channels
+    description: ""
+    columns:
+      - name: attraction_channel_id
+        data_type: uint32
+        description: ""
+
+      - name: attraction_channel_name
+        data_type: string
+        description: ""
+
+      - name: attraction_channel_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: attraction_channel_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: attraction_channel_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+  - name: avia_margin
+    description: ""
+    columns:
+      - name: avia_margin_id
+        data_type: uint32
+        description: ""
+
+      - name: avia_margin_pos_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_company_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_account_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_airline_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_fare_class
+        data_type: string
+        description: ""
+
+      - name: avia_margin_is_corporate
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_markup
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: avia_margin_currency_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_type
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_created_at
+        data_type: datetime
+        description: ""
+
+      - name: avia_margin_updated_at
+        data_type: datetime
+        description: ""
+
+      - name: avia_margin_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_benchmark_account_id
+        data_type: int32
+        description: ""
+
+      - name: avia_margin_benchmark_markup
+        data_type: decimal(12, 2)
+        description: ""
+
+  - name: avia_search_results_directions
+    description: ""
+    columns:
+      - name: direction_id
+        data_type: int32
+        description: ""
+
+      - name: direction_result_id
+        data_type: int32
+        description: ""
+
+      - name: direction_elapsed
+        data_type: int32
+        description: ""
+
+      - name: direction_non_refundable
+        data_type: int32
+        description: ""
+
+      - name: direction_notified
+        data_type: int8
+        description: ""
+
+  - name: avia_search_results_segments
+    description: ""
+    columns:
+      - name: segment_segment_id
+        data_type: int32
+        description: ""
+
+      - name: segment_direction_id
+        data_type: int32
+        description: ""
+
+      - name: segment_departure_airport
+        data_type: string
+        description: ""
+
+      - name: segment_departure_terminal
+        data_type: string
+        description: ""
+
+      - name: segment_departure_time
+        data_type: datetime64(0)
+        description: ""
+
+      - name: segment_arrival_airport
+        data_type: string
+        description: ""
+
+      - name: segment_arrival_terminal
+        data_type: string
+        description: ""
+
+      - name: segment_arrival_time
+        data_type: datetime64(0)
+        description: ""
+
+      - name: segment_flight_number
+        data_type: string
+        description: ""
+
+      - name: segment_operating_flight_number
+        data_type: string
+        description: ""
+
+      - name: segment_elapsed_time
+        data_type: int32
+        description: ""
+
+      - name: segment_class
+        data_type: string
+        description: ""
+
+      - name: segment_marketing_airline
+        data_type: string
+        description: ""
+
+      - name: segment_operating_airline
+        data_type: string
+        description: ""
+
+      - name: segment_resbook_desig_code
+        data_type: string
+        description: ""
+
+      - name: segment_airequiptype
+        data_type: string
+        description: ""
+
+      - name: segment_fare_basis
+        data_type: string
+        description: ""
+
+      - name: segment_fare_global_ind
+        data_type: string
+        description: ""
+
+      - name: segment_marriage_group
+        data_type: string
+        description: ""
+
+      - name: segment_weight_adt
+        data_type: string
+        description: ""
+
+      - name: segment_weight_chd
+        data_type: string
+        description: ""
+
+      - name: segment_weight_inf
+        data_type: string
+        description: ""
+
+      - name: segment_breakpoint
+        data_type: int8
+        description: ""
+
+      - name: segment_fare_adt
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: segment_fare_cnn
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: segment_fare_inf
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: segment_original_airline
+        data_type: string
+        description: ""
+
+      - name: segment_pieces_adt
+        data_type: string
+        description: ""
+
+      - name: segment_pieces_hand_adt
+        data_type: string
+        description: ""
+
+      - name: segment_weight_hand_adt
+        data_type: string
+        description: ""
+
+      - name: segment_departure_date
+        data_type: date32
+        description: ""
+
+      - name: segment_refunded
+        data_type: int8
+        description: ""
+
+  - name: avia_search_results
+    description: ""
+    columns:
+      - name: result_id
+        data_type: int32
+        description: ""
+
+      - name: result_validating_carrier
+        data_type: string
+        description: ""
+
+      - name: result_non_refundable
+        data_type: int8
+        description: ""
+
+      - name: result_last_ticket_date
+        data_type: datetime64(0)
+        description: ""
+
+  - name: avia_service_brand_data
+    description: ""
+    columns:
+      - name: avia_service_brand_data_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_brand_data_service_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_brand_data_locale_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_brand_data_info
+        data_type: string
+        description: ""
+
+      - name: avia_service_brand_data_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: avia_service_brand_data_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+  - name: avia_services
+    description: ""
+    columns:
+      - name: avia_service_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: avia_service_order_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_variant_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_route
+        data_type: string
+        description: ""
+
+      - name: avia_service_gds
+        data_type: string
+        description: ""
+
+      - name: avia_service_ticket_pcc
+        data_type: string
+        description: ""
+
+      - name: avia_service_book_pcc
+        data_type: string
+        description: ""
+
+      - name: avia_service_country_code
+        data_type: string
+        description: ""
+
+      - name: avia_service_stock
+        data_type: string
+        description: ""
+
+      - name: avia_service_pnr
+        data_type: string
+        description: ""
+
+      - name: avia_service_booking_code
+        data_type: string
+        description: ""
+
+      - name: avia_service_provider_order_id
+        data_type: string
+        description: ""
+
+      - name: avia_service_auth_code
+        data_type: string
+        description: ""
+
+      - name: avia_service_class
+        data_type: string
+        description: ""
+
+      - name: avia_service_totalcost
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_reprice_amount
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_clean_total_price
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: avia_service_ticketfare
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_tickettax
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_penalty
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_return_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_markup
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_markup_return
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_provider_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_reason
+        data_type: int32
+        description: ""
+
+      - name: avia_service_minimal_tarif
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_lock_reason
+        data_type: string
+        description: ""
+
+      - name: avia_service_timelimit_notified
+        data_type: int8
+        description: ""
+
+      - name: avia_service_trip_notified
+        data_type: int8
+        description: ""
+
+      - name: avia_service_fee_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_markup_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_aviashift
+        data_type: int32
+        description: ""
+
+      - name: avia_service_aviashift_manager
+        data_type: string
+        description: ""
+
+      - name: avia_service_aviashift_net_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_variants
+        data_type: string
+        description: ""
+
+      - name: avia_service_is_arbitrary
+        data_type: int8
+        description: ""
+
+      - name: avia_service_comment
+        data_type: string
+        description: ""
+
+      - name: avia_service_account_code
+        data_type: string
+        description: ""
+
+      - name: avia_service_exchange_reason
+        data_type: string
+        description: ""
+
+      - name: avia_service_expired_id
+        data_type: int32
+        description: ""
+
+      - name: avia_service_map_order_id
+        data_type: string
+        description: ""
+
+      - name: avia_service_map_order_amount
+        data_type: int32
+        description: ""
+
+      - name: avia_service_map_order_auth_code
+        data_type: string
+        description: ""
+
+      - name: avia_service_map_order_status
+        data_type: int32
+        description: ""
+
+      - name: avia_service_timelimit_notified_by_time
+        data_type: string
+        description: ""
+
+      - name: avia_service_forced_exchange
+        data_type: int32
+        description: ""
+
+      - name: avia_service_show_cancel_amount
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: avia_service_voucher_discount
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: avia_service_min_search_price
+        data_type: int32
+        description: ""
+
+      - name: avia_service_max_search_price
+        data_type: int32
+        description: ""
+
+      - name: avia_service_forced_return
+        data_type: int32
+        description: ""
+
+      - name: avia_service_is_charter
+        data_type: int8
+        description: ""
+
+      - name: avia_service_void_time_limit
+        data_type: datetime64(0)
+        description: ""
+
+      - name: avia_service_is_partial_refund
+        data_type: int8
+        description: ""
+
+      - name: avia_service_seat_selection_is_allowed
+        data_type: int8
+        description: ""
+
+      - name: avia_service_ancillary_selection_is_allowed
+        data_type: int8
+        description: ""
+
+  - name: companies
+    description: ""
+    columns:
+      - name: company_id
+        data_type: int32
+        description: ""
+
+      - name: company_parent_id
+        data_type: int32
+        description: ""
+
+      - name: company_add_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_name
+        data_type: string
+        description: ""
+
+      - name: company_inn
+        data_type: string
+        description: ""
+
+      - name: company_kpp
+        data_type: string
+        description: ""
+
+      - name: company_manager
+        data_type: int8
+        description: ""
+
+      - name: company_active
+        data_type: int8
+        description: ""
+
+      - name: company_contract_date
+        data_type: date32
+        description: ""
+
+      - name: company_responsible_manager_id
+        data_type: int32
+        description: ""
+
+      - name: company_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: company_handler_manager_id
+        data_type: int32
+        description: ""
+
+      - name: company_point_of_sale_id
+        data_type: int32
+        description: ""
+
+      - name: company_country_id
+        data_type: int32
+        description: ""
+
+      - name: company_currency_id
+        data_type: int32
+        description: ""
+
+      - name: company_update_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_attraction_channel_id
+        data_type: uint32
+        description: ""
+
+      - name: company_crm_number
+        data_type: string
+        description: ""
+
+  - name: company_history
+    description: ""
+    columns:
+      - name: company_history_id
+        data_type: int32
+        description: ""
+
+      - name: company_history_user_id
+        data_type: int32
+        description: ""
+
+      - name: company_history_company_id
+        data_type: int16
+        description: ""
+
+      - name: company_history_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: company_history_description
+        data_type: string
+        description: ""
+
+  - name: currency_value
+    description: ""
+    columns:
+      - name: currency_value_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_from_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_to_currency_id
+        data_type: int32
+        description: ""
+
+      - name: currency_value_amount
+        data_type: decimal(20, 10)
+        description: ""
+
+      - name: currency_value_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: currency_value_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: currency_value_currency_source_id
+        data_type: uint32
+        description: ""
+
+  - name: hotels_services
+    description: ""
+    columns:
+      - name: hotel_service_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_account_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_service_order_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_hotel_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_service_serviceorder_id
+        data_type: string
+        description: ""
+
+      - name: hotel_service_serviceaccommodation_id
+        data_type: string
+        description: ""
+
+      - name: hotel_service_room_name
+        data_type: string
+        description: ""
+
+      - name: hotel_service_room_provider
+        data_type: string
+        description: ""
+
+      - name: hotel_service_contract_id
+        data_type: int32
+        description: ""
+
+  - name: hotels
+    description: ""
+    columns:
+      - name: hotel_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_region_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_country_code
+        data_type: string
+        description: ""
+
+      - name: hotel_city
+        data_type: string
+        description: ""
+
+      - name: hotel_star_rating
+        data_type: int32
+        description: ""
+
+      - name: hotel_travel_line_id
+        data_type: int32
+        description: ""
+
+      - name: hotel_name
+        data_type: string
+        description: ""
+
+      - name: hotel_country
+        data_type: string
+        description: ""
+
+      - name: hotel_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: hotel_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: hotel_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+  - name: orders
+    description: ""
+    columns:
+      - name: order_id
+        data_type: int32
+        description: ""
+
+      - name: order_company_id
+        data_type: int32
+        description: ""
+
+      - name: order_contact_person_string
+        data_type: string
+        description: ""
+
+      - name: order_type
+        data_type: int32
+        description: ""
+
+      - name: order_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: order_update
+        data_type: datetime64(0)
+        description: ""
+
+  - name: provider_hotels
+    description: ""
+    columns:
+      - name: provider_hotel_id
+        data_type: int32
+        description: ""
+
+      - name: provider_hotel_provider_id
+        data_type: int32
+        description: ""
+
+      - name: provider_hotel_hotel_id
+        data_type: int32
+        description: ""
+
+  - name: provider_price_rules
+    description: ""
+    columns:
+      - name: provider_price_rule_id
+        data_type: int32
+        description: ""
+
+      - name: provider_price_rule_provider_id
+        data_type: int32
+        description: ""
+
+      - name: provider_price_rule_company_id
+        data_type: int32
+        description: ""
+
+      - name: provider_price_rule_agreement_id
+        data_type: int32
+        description: ""
+
+      - name: provider_price_rule_contract_type
+        data_type: int8
+        description: ""
+
+      - name: provider_price_rule_contract_commission
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: provider_price_rule_corp_contract_type
+        data_type: int8
+        description: ""
+
+      - name: provider_price_rule_corp_contract_commission
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: provider_price_rule_created_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: provider_price_rule_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: provider_price_rule_mark_to_delete
+        data_type: int32
+        description: ""
+
+  - name: service_types
+    description: ""
+    columns:
+      - name: service_type_id
+        data_type: int32
+        description: ""
+
+      - name: service_type_name
+        data_type: string
+        description: ""
+
+  - name: services
+    description: ""
+    columns:
+      - name: service_id
+        data_type: int32
+        description: ""
+
+      - name: service_create_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: service_update_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: service_settlement_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: service_order_id
+        data_type: int32
+        description: ""
+
+      - name: service_type
+        data_type: int32
+        description: ""
+
+      - name: service_sub_id
+        data_type: int32
+        description: ""
+
+      - name: service_manager_id
+        data_type: int32
+        description: ""
+
+      - name: service_acceptor_id
+        data_type: int32
+        description: ""
+
+      - name: service_accept
+        data_type: int32
+        description: ""
+
+      - name: service_accept_comment
+        data_type: int32
+        description: ""
+
+      - name: service_base_service_id
+        data_type: int32
+        description: ""
+
+      - name: service_card_transaction_id
+        data_type: int32
+        description: ""
+
+      - name: service_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: service_current_status
+        data_type: int32
+        description: ""
+
+      - name: service_provider_order_id
+        data_type: string
+        description: ""
+
+      - name: service_return_fees_reason
+        data_type: string
+        description: ""
+
+      - name: service_init_accept
+        data_type: int32
+        description: ""
+
+      - name: service_init_acceptor_comment
+        data_type: string
+        description: ""
+
+      - name: service_approval_status
+        data_type: int32
+        description: ""
+
+      - name: service_approval_link
+        data_type: int32
+        description: ""
+
+      - name: service_is_trip_ended
+        data_type: int32
+        description: ""
+
+      - name: service_is_arbitrary
+        data_type: int32
+        description: ""
+
+      - name: service_timelimit
+        data_type: datetime64(0)
+        description: ""
+
+      - name: service_is_expired
+        data_type: int32
+        description: ""
+
+      - name: service_departure_time_zone
+        data_type: string
+        description: ""
+
+      - name: service_force_approval_reason
+        data_type: int8
+        description: ""
+
+      - name: service_issue_status
+        data_type: string
+        description: ""
+
+      - name: service_replaced_by_service_id
+        data_type: int64
+        description: ""
+
+      - name: service_paid_otherwise
+        data_type: int8
+        description: ""
+
+      - name: service_payment_flow_type
+        data_type: string
+        description: ""
+
+      - name: service_payment_flow_acquiring_id
+        data_type: int32
+        description: ""
+
+  - name: transactions
+    description: ""
+    columns:
+      - name: transaction_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_account_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_company_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_user_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_status
+        data_type: int32
+        description: ""
+
+      - name: transaction_is_exchange
+        data_type: int8
+        description: ""
+
+      - name: transaction_description
+        data_type: string
+        description: ""
+
+      - name: transaction_provider
+        data_type: string
+        description: ""
+
+      - name: transaction_provider_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_passenger_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_passenger_uid
+        data_type: int32
+        description: ""
+
+      - name: transaction_order_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_sub_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_ticket_number
+        data_type: string
+        description: ""
+
+      - name: transaction_ticket_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_emd_number
+        data_type: string
+        description: ""
+
+      - name: transaction_net_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_fare
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_taxes
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_sell_total
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_sell_total_without_vat
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_return_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_tax_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_penalty
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_commission_type
+        data_type: int8
+        description: ""
+
+      - name: transaction_commission_value
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_commission_rub_value
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_provider_fee
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_mark_to_delete
+        data_type: int8
+        description: ""
+
+      - name: transaction_contract_owner_client
+        data_type: int32
+        description: ""
+
+      - name: transaction_contract_owner_provider
+        data_type: int32
+        description: ""
+
+      - name: transaction_subagent_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_subagent_fee
+        data_type: decimal(10, 2)
+        description: ""
+
+      - name: transaction_subagent_return_fee
+        data_type: decimal(10, 2)
+        description: ""
+
+      - name: transaction_service_start_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_service_end_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_markup
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_return_markup
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_10
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_18
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_19
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_22
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_origin
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_18
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_19
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_22
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_12
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_16
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_12
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_vat_16
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_5
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_7
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_ext_vat_15
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_net_total_full
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_invoice_id
+        data_type: string
+        description: ""
+
+      - name: transaction_invoice_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_act_id
+        data_type: string
+        description: ""
+
+      - name: transaction_act_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_parent_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_provider_paid_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_agent_paid_summ
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_sub_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_organization_prefix
+        data_type: string
+        description: ""
+
+      - name: transactions_non_refundable_fare
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transactions_non_refundable_taxes
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_original_currency_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_net_total_origin
+        data_type: decimal(18, 2)
+        description: ""
+
+      - name: transaction_voucher_discount
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: transaction_agreement_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_delta
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: transaction_payment_type
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_payment_flow_type
+        data_type: string
+        description: ""
+
+      - name: transaction_service_payment_flow_acquiring_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_service_payment_flow_amount
+        data_type: decimal(14, 4)
+        description: ""
+
+      - name: transaction_payment_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_acquiring_id
+        data_type: int32
+        description: ""
+
+      - name: transaction_currency_rate
+        data_type: decimal(20, 10)
+        description: ""
+
+      - name: transaction_currency_markup
+        data_type: decimal(12, 2)
+        description: ""
+
+      - name: transaction_updated_at
+        data_type: datetime64(0)
+        description: ""
+
+      - name: transaction_is_pos_reseller
+        data_type: int8
+        description: ""
+
+      - name: transaction_base_transaction_id
+        data_type: int64
+        description: ""
+
+  - name: users
+    description: ""
+    columns:
+      - name: user_id
+        data_type: int32
+        description: ""
+
+      - name: user_company_id
+        data_type: int32
+        description: ""
+
+      - name: user_country_id
+        data_type: int32
+        description: ""
+
+      - name: user_email
+        data_type: string
+        description: ""
+
+      - name: user_first_name
+        data_type: string
+        description: ""
+
+      - name: user_middle_name
+        data_type: string
+        description: ""
+
+      - name: user_last_name
+        data_type: string
+        description: ""
+
+      - name: user_phone
+        data_type: string
+        description: ""
+
+      - name: user_is_coordinator
+        data_type: int8
+        description: ""
+
+      - name: user_is_main_coordinator
+        data_type: int8
+        description: ""
+
+      - name: user_add_date
+        data_type: datetime64(0)
+        description: ""
+
+      - name: user_active
+        data_type: int8
+        description: ""
+
+      - name: user_position
+        data_type: string
+        description: ""
+
+      - name: user_is_manager
+        data_type: int8
+        description: ""
+
+      - name: user_is_main_manager
+        data_type: int8
+        description: ""
+
+      - name: user_mark_to_delete
+        data_type: int32
+        description: ""
+
+      - name: user_is_vip
+        data_type: int32
+        description: ""
+
+      - name: user_is_megavip
+        data_type: int8
+        description: ""
+
