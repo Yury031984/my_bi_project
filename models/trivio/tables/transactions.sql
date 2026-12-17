@@ -15,6 +15,7 @@
     {% set max_ts_query %}
         SELECT coalesce(
             toString(max(transaction_updated_at) - INTERVAL 7 DAY)
+        )
         FROM {{ this }}
     {% endset %}
     {% set results = run_query(max_ts_query) %}
