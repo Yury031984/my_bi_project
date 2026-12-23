@@ -17,6 +17,7 @@ SELECT
     user_last_name,
     user_phone,
     user_is_coordinator,
+    user_private_order_user_id,
     user_is_main_coordinator,
     toDateTime64(coalesce(user_add_date, toDateTime('1970-01-01 00:00:00')), 0) AS user_add_date,
     user_active,
