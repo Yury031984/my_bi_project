@@ -30,7 +30,7 @@ WITH
             min(sst.transaction_order_id) AS min_order_id
         FROM {{ ref('transactions') }} AS sst
         WHERE sst.transaction_status IN (1, 2, 5)
-          AND sst.transaction_date >= (today() - toIntervalMonth(12))
+          AND sst.transaction_date >= (today() - toIntervalMonth(13))
           AND sst.transaction_mark_to_delete = 0
         GROUP BY sst.transaction_service_id
     ),
@@ -43,7 +43,7 @@ WITH
             ON mot_.transaction_service_id = ss.transaction_service_id
         WHERE mot_.transaction_order_id = ss.min_order_id
           AND mot_.transaction_status = 1
-          AND mot_.transaction_date >= (today() - toIntervalMonth(12))
+          AND mot_.transaction_date >= (today() - toIntervalMonth(13))
         GROUP BY mot_.transaction_service_id, mot_.transaction_id
     ),
     transaction_calculated AS (
@@ -77,7 +77,7 @@ WITH
         LEFT JOIN {{ ref('users') }} AS tcu
             ON tcu.user_id = tcalc.transaction_user_id
         WHERE tcalc.transaction_status IN (1, 2, 5)
-          AND tcalc.transaction_date >= (today() - toIntervalMonth(12))
+          AND tcalc.transaction_date >= (today() - toIntervalMonth(13))
     )
 
 SELECT
@@ -157,7 +157,7 @@ LEFT JOIN {{ ref('users') }} AS u ON u.user_id = t.transaction_user_id
 LEFT JOIN transaction_calculated AS tc ON t.transaction_id = tc.transaction_id
 LEFT JOIN gds ON gds.service_id = t.transaction_service_id
 WHERE t.transaction_status IN (1, 2, 5)
-  AND t.transaction_date >= (today() - toIntervalMonth(12))
+  AND t.transaction_date >= (today() - toIntervalMonth(13))
   AND t.transaction_user_id != 1
   AND t.transaction_mark_to_delete = 0
   AND t.transaction_type != 301
